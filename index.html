@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anti Quizzer — Web Dev I Lab 4</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="confetti-canvas"></canvas>
+
+  <div class="quiz-wrapper">
+
+    <!-- 1. START SCREEN -->
+    <div id="start-screen" class="screen active">
+      <div class="header-badge">Web Dev I • Lab Assignment 4</div>
+      <h1 class="title">Anti Quizzer</h1>
+      <p class="description">Test your JavaScript fundamentals with this quiz game featuring real-time feedback and dynamic scoring.</p>
+
+      <div class="features-grid">
+        <div class="feature-box">
+          <span class="feature-label">Questions</span>
+          <span class="feature-val">6 Core JS</span>
+        </div>
+        <div class="feature-box">
+          <span class="feature-label">Evaluation</span>
+          <span class="feature-val">Instant Feedback</span>
+        </div>
+        <div class="feature-box">
+          <span class="feature-label">Scoring</span>
+          <span class="feature-val">Real-time Tracker</span>
+        </div>
+        <div class="feature-box">
+          <span class="feature-label">Audio</span>
+          <span class="feature-val">Synthesizer Feedback</span>
+        </div>
+      </div>
+
+      <button id="btn-start-interactive" class="btn-primary">
+        Start Interactive Quiz
+      </button>
+
+      <button id="btn-run-console" class="btn-secondary">
+        Run Console / Prompt Mode
+      </button>
+    </div>
+
+    <!-- 2. QUIZ SCREEN -->
+    <div id="quiz-screen" class="screen">
+      <div class="quiz-top-bar">
+        <span id="progress-text" class="progress-text">Question 1 of 6</span>
+        <span id="live-score" class="live-score-badge">Score: 0</span>
+      </div>
+
+      <div class="progress-track">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+
+      <div class="question-card">
+        <h2 id="question-title" class="question-title">Question loading...</h2>
+      </div>
+
+      <div class="input-group">
+        <input type="text" id="answer-input" class="answer-input" placeholder="Type your answer here..." autocomplete="off">
+        <button id="btn-submit-answer" class="btn-primary">Submit Answer</button>
+      </div>
+
+      <div id="feedback-box" class="feedback-box"></div>
+    </div>
+
+    <!-- 3. RESULT SCREEN -->
+    <div id="result-screen" class="screen">
+      <div class="result-content">
+        <div class="result-label">Quiz Completed</div>
+        <div id="final-score" class="score-circle">100%</div>
+        <div id="score-stats" class="score-stats">You scored 6 out of 6 questions correctly</div>
+        <div id="performance-msg" class="performance-msg">Outstanding! Perfect score!</div>
+
+        <button id="btn-restart" class="btn-primary">
+          Play Again
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

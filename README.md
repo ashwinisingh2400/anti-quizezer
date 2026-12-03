@@ -32,6 +32,7 @@ A simple, interactive JavaScript quiz game that executes using standard browser 
 2. Choose **"Start Interactive Quiz"** for the visual UI or **"Run Console / Prompt Mode"** for standard prompt dialogs.
 3. Complete the quiz and view your score.
 
+### Option 3: https://antiquize.vercel.app/ website link
 ---
 
 ## 📋 Features & Implementation Details
